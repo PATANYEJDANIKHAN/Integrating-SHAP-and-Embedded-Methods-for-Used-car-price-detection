@@ -1,0 +1,13 @@
+feature,lime_importance
+model_year,0.0
+mileage,0.0
+engine_size,0.0
+accident,0.0
+brand_Toyota,0.0
+brand_Ford,0.0
+brand_BMW,0.0
+brand_Mercedes-Benz,0.0
+brand_Porsche,0.0
+fuel_Gasoline,0.0
+fuel_Hybrid,0.0
+fuel_Diesel,0.0

@@ -1,0 +1,5 @@
+Feature,Correlation,Strength
+mileage,0.3055280689281811,Moderate
+model_year,0.19949617383427498,Weak
+engine_size,0.17386464520176864,Weak
+accident,0.11408784423538446,Weak
